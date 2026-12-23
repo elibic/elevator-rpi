@@ -1,0 +1,11 @@
+.gitattributes
+SHARED
+SKILL.md
+references/diagnose.md
+references/esp.md
+references/real-device.md
+references/report.md
+references/review.md
+references/rpi.md
+scripts/check_copies.sh
+scripts/collect_rpi.sh
