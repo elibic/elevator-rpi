@@ -1,0 +1,2 @@
+# Scripts are piped to Linux devices: a CRLF checkout on Windows would break them.
+*.sh text eol=lf
